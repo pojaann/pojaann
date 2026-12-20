@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="190" viewBox="0 0 960 190" role="img" aria-label="Say Hello - GitHub @pojaann">
+  <defs>
+    <linearGradient id="footCobalt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2754B8"/>
+      <stop offset="55%" stop-color="#4780E8"/>
+      <stop offset="100%" stop-color="#2F62CC"/>
+    </linearGradient>
+    <filter id="grainFoot" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="29" result="noise"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.08 0" in="noise" result="tint"/>
+      <feBlend mode="overlay" in="SourceGraphic" in2="tint"/>
+    </filter>
+    <clipPath id="footClip">
+      <rect x="0" y="0" width="960" height="190" rx="6"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#footClip)">
+    <rect width="960" height="190" fill="url(#footCobalt)"/>
+    <rect width="960" height="190" fill="#4780E8" fill-opacity="0.01" filter="url(#grainFoot)"/>
+    <path d="M 0 130 L 960 44" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+    <rect x="1.5" y="1.5" width="957" height="187" rx="5" fill="none" stroke="#0E1117" stroke-width="3"/>
+
+    <!-- Checkerboards -->
+    <g transform="translate(24, 18)" fill="#F6F8FC">
+      <rect x="0" y="0" width="7" height="7"/><rect x="14" y="0" width="7" height="7"/><rect x="28" y="0" width="7" height="7"/>
+      <rect x="7" y="7" width="7" height="7"/><rect x="21" y="7" width="7" height="7"/><rect x="35" y="7" width="7" height="7"/>
+    </g>
+    <g transform="translate(894, 18)" fill="#F6F8FC">
+      <rect x="0" y="0" width="7" height="7"/><rect x="14" y="0" width="7" height="7"/><rect x="28" y="0" width="7" height="7"/>
+      <rect x="7" y="7" width="7" height="7"/><rect x="21" y="7" width="7" height="7"/><rect x="35" y="7" width="7" height="7"/>
+    </g>
+
+    <!-- Big tilted SAY HELLO headline -->
+    <g transform="translate(42, 114) rotate(-3)">
+      <text x="5" y="5" font-family="Impact, 'Arial Black', sans-serif" font-size="84" letter-spacing="4" fill="#0E1117" opacity="0.30">SAY HELLO</text>
+      <text x="0" y="0" font-family="Impact, 'Arial Black', sans-serif" font-size="84" letter-spacing="4" fill="#F6F8FC" stroke="#0E1117" stroke-width="2" paint-order="stroke fill">SAY HELLO</text>
+      <rect x="2" y="14" width="228" height="6" fill="#F6C927"/>
+      <text x="242" y="22" font-family="'Consolas', monospace" font-size="12" font-weight="800" letter-spacing="2" fill="#F6F8FC">またね · LET'S BUILD</text>
+    </g>
+
+    <!-- Shout wedges -->
+    <g fill="#F6F8FC" stroke="#0E1117" stroke-width="2.5">
+      <polygon points="484,78 526,64 528,76 486,88"/>
+      <polygon points="488,104 532,102 532,114 488,114"/>
+    </g>
+
+    <!-- Jagged sticker button visual -->
+    <g transform="translate(658, 92) rotate(3)">
+      <polygon points="-108,-42 -26,-52 70,-46 116,-34 112,38 36,48 -68,42 -114,30"
+        fill="#0E1117" transform="translate(7,7)"/>
+      <polygon points="-108,-42 -26,-52 70,-46 116,-34 112,38 36,48 -68,42 -114,30"
+        fill="#F6F8FC" stroke="#0E1117" stroke-width="3.5"/>
+      <text x="0" y="-6" text-anchor="middle" font-family="'Consolas', monospace" font-size="11.5" font-weight="800" letter-spacing="1.5" fill="#E02D22">GITHUB PROFILE</text>
+      <text x="0" y="24" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-size="30" letter-spacing="1" fill="#0E1117">@POJAANN</text>
+    </g>
+
+    <!-- Double-oval callout -->
+    <g transform="translate(866, 62) rotate(-6)">
+      <ellipse cx="0" cy="0" rx="46" ry="15" fill="none" stroke="#F6F8FC" stroke-width="2" transform="rotate(-4)"/>
+      <ellipse cx="0" cy="0" rx="44" ry="14" fill="none" stroke="#F6F8FC" stroke-width="1.6" transform="rotate(6)"/>
+      <text x="0" y="4.5" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="800" fill="#F6F8FC">Follow me</text>
+    </g>
+
+    <!-- Barcode bottom-right -->
+    <g transform="translate(816, 134)">
+      <rect x="3" y="3" width="118" height="40" fill="#0E1117"/>
+      <rect x="0" y="0" width="118" height="40" fill="#F6F8FC" stroke="#0E1117" stroke-width="2.5"/>
+      <g fill="#0E1117">
+        <rect x="8" y="6" width="3" height="22"/>
+        <rect x="14" y="6" width="1.5" height="22"/>
+        <rect x="18" y="6" width="4" height="22"/>
+        <rect x="25" y="6" width="2" height="22"/>
+        <rect x="30" y="6" width="1.5" height="22"/>
+        <rect x="35" y="6" width="4.5" height="22"/>
+        <rect x="43" y="6" width="2" height="22"/>
+        <rect x="48" y="6" width="3" height="22"/>
+        <rect x="54" y="6" width="1.5" height="22"/>
+        <rect x="59" y="6" width="4" height="22"/>
+        <rect x="66" y="6" width="2.5" height="22"/>
+        <rect x="72" y="6" width="1.5" height="22"/>
+        <rect x="77" y="6" width="3.5" height="22"/>
+        <rect x="84" y="6" width="2" height="22"/>
+        <rect x="89" y="6" width="4" height="22"/>
+        <rect x="96" y="6" width="1.5" height="22"/>
+        <rect x="101" y="6" width="2.5" height="22"/>
+        <rect x="106" y="6" width="4" height="22"/>
+      </g>
+      <text x="59" y="36" text-anchor="middle" font-family="'Consolas', monospace" font-size="8.5" font-weight="700" letter-spacing="2.2" fill="#0E1117">152045499</text>
+    </g>
+  </g>
+</svg>
