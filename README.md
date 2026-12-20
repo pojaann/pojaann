@@ -1,4 +1,4 @@
-div align="center">
+<div align="center">
   <a href="https://github.com/pojaann">
     <img src="./assets/hero.svg" width="100%" alt="POJAANN — Muhammad Fauzan · Frontend & Full-Stack Engineer" />
   </a>
