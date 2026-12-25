@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="148" viewBox="0 0 960 148" shape-rendering="crispEdges" role="img" aria-label="Learning Streak - Current 4 DAYS, Longest 4 DAYS, Active 18 DAYS">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="148" viewBox="0 0 960 148" shape-rendering="crispEdges" role="img" aria-label="Learning Streak - Current 0 DAYS, Longest 4 DAYS, Active 18 DAYS">
   <defs>
     <clipPath id="stClip"><rect x="0" y="0" width="960" height="148" rx="6"/></clipPath>
   </defs>
@@ -711,20 +711,26 @@
     <rect x="194" y="76" width="2" height="2" fill="#94B0C2"/>
     <rect x="194" y="78" width="2" height="2" fill="#94B0C2"/>
     <rect x="194" y="80" width="2" height="2" fill="#94B0C2"/>
-    <rect x="194" y="82" width="2" height="2" fill="#94B0C2"/><rect x="121" y="95" width="3" height="3" fill="#0D0E17"/>
-    <rect x="133" y="95" width="3" height="3" fill="#0D0E17"/>
+    <rect x="194" y="82" width="2" height="2" fill="#94B0C2"/><rect x="124" y="95" width="3" height="3" fill="#0D0E17"/>
+    <rect x="127" y="95" width="3" height="3" fill="#0D0E17"/>
+    <rect x="130" y="95" width="3" height="3" fill="#0D0E17"/>
     <rect x="121" y="98" width="3" height="3" fill="#0D0E17"/>
+    <rect x="130" y="98" width="3" height="3" fill="#0D0E17"/>
     <rect x="133" y="98" width="3" height="3" fill="#0D0E17"/>
     <rect x="121" y="101" width="3" height="3" fill="#0D0E17"/>
+    <rect x="127" y="101" width="3" height="3" fill="#0D0E17"/>
     <rect x="133" y="101" width="3" height="3" fill="#0D0E17"/>
     <rect x="121" y="104" width="3" height="3" fill="#0D0E17"/>
-    <rect x="124" y="104" width="3" height="3" fill="#0D0E17"/>
     <rect x="127" y="104" width="3" height="3" fill="#0D0E17"/>
-    <rect x="130" y="104" width="3" height="3" fill="#0D0E17"/>
     <rect x="133" y="104" width="3" height="3" fill="#0D0E17"/>
+    <rect x="121" y="107" width="3" height="3" fill="#0D0E17"/>
+    <rect x="124" y="107" width="3" height="3" fill="#0D0E17"/>
     <rect x="133" y="107" width="3" height="3" fill="#0D0E17"/>
+    <rect x="121" y="110" width="3" height="3" fill="#0D0E17"/>
     <rect x="133" y="110" width="3" height="3" fill="#0D0E17"/>
-    <rect x="133" y="113" width="3" height="3" fill="#0D0E17"/>
+    <rect x="124" y="113" width="3" height="3" fill="#0D0E17"/>
+    <rect x="127" y="113" width="3" height="3" fill="#0D0E17"/>
+    <rect x="130" y="113" width="3" height="3" fill="#0D0E17"/>
     <rect x="157" y="95" width="3" height="3" fill="#0D0E17"/>
     <rect x="160" y="95" width="3" height="3" fill="#0D0E17"/>
     <rect x="163" y="95" width="3" height="3" fill="#0D0E17"/>
@@ -786,20 +792,26 @@
     <rect x="214" y="113" width="3" height="3" fill="#0D0E17"/>
     <rect x="217" y="113" width="3" height="3" fill="#0D0E17"/>
     <rect x="220" y="113" width="3" height="3" fill="#0D0E17"/>
-    <rect x="118" y="92" width="3" height="3" fill="#EF5350"/>
-    <rect x="130" y="92" width="3" height="3" fill="#EF5350"/>
+    <rect x="121" y="92" width="3" height="3" fill="#EF5350"/>
+    <rect x="124" y="92" width="3" height="3" fill="#EF5350"/>
+    <rect x="127" y="92" width="3" height="3" fill="#EF5350"/>
     <rect x="118" y="95" width="3" height="3" fill="#EF5350"/>
+    <rect x="127" y="95" width="3" height="3" fill="#EF5350"/>
     <rect x="130" y="95" width="3" height="3" fill="#EF5350"/>
     <rect x="118" y="98" width="3" height="3" fill="#EF5350"/>
+    <rect x="124" y="98" width="3" height="3" fill="#EF5350"/>
     <rect x="130" y="98" width="3" height="3" fill="#EF5350"/>
     <rect x="118" y="101" width="3" height="3" fill="#EF5350"/>
-    <rect x="121" y="101" width="3" height="3" fill="#EF5350"/>
     <rect x="124" y="101" width="3" height="3" fill="#EF5350"/>
-    <rect x="127" y="101" width="3" height="3" fill="#EF5350"/>
     <rect x="130" y="101" width="3" height="3" fill="#EF5350"/>
+    <rect x="118" y="104" width="3" height="3" fill="#EF5350"/>
+    <rect x="121" y="104" width="3" height="3" fill="#EF5350"/>
     <rect x="130" y="104" width="3" height="3" fill="#EF5350"/>
+    <rect x="118" y="107" width="3" height="3" fill="#EF5350"/>
     <rect x="130" y="107" width="3" height="3" fill="#EF5350"/>
-    <rect x="130" y="110" width="3" height="3" fill="#EF5350"/>
+    <rect x="121" y="110" width="3" height="3" fill="#EF5350"/>
+    <rect x="124" y="110" width="3" height="3" fill="#EF5350"/>
+    <rect x="127" y="110" width="3" height="3" fill="#EF5350"/>
     <rect x="154" y="92" width="3" height="3" fill="#EF5350"/>
     <rect x="157" y="92" width="3" height="3" fill="#EF5350"/>
     <rect x="160" y="92" width="3" height="3" fill="#EF5350"/>
